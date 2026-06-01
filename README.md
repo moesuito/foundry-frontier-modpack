@@ -2,7 +2,7 @@
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-green.svg?style=flat-square&logo=minecraft)](https://minecraft.net)
 [![Forge](https://img.shields.io/badge/Forge-47.4.20-red.svg?style=flat-square)](https://files.minecraftforge.net)
-[![Versão](https://img.shields.io/badge/Version-v2.1.0-blue.svg?style=flat-square)](https://github.com/moesuito/foundry-frontier-modpack/releases)
+[![Versão](https://img.shields.io/badge/Version-v2.3.0-blue.svg?style=flat-square)](https://github.com/moesuito/foundry-frontier-modpack/releases)
 [![Plataforma](https://img.shields.io/badge/Launcher-Prism%20%2F%20PolyMC-orange.svg?style=flat-square)](#)
 
 Bem-vindo ao **Foundry & Frontier**, um modpack técnico focado em engenharia industrial avançada, automação encadeada e exploração espacial no Minecraft 1.20.1.
@@ -61,12 +61,22 @@ graph TD
 
 ---
 
-## ⚡ Novidades do Patch v2.1.0
+## ⚡ Novidades do Patch v2.3.0
 
-A versão `v2.1.0` adiciona novas mecânicas de transmissão e física elétrica:
-* **Create: New Age:** Adiciona geração elétrica ao Create via bobinas giratórias e reatores nucleares modulares.
-* **More Create Burners:** Habilita aquecedores elétricos e flexíveis integrados para as fornalhas e máquinas.
-* **Create: Power Grid:** Simula redes de energia baseadas na Lei de Ohm, exigindo atenção com resistores, capacitores e sobrecargas reais de circuitos.
+A versão `v2.3.0` adiciona facilidades para construções em larga escala:
+* **Construction Wand:** Adiciona varinhas de construção de diferentes materiais (pedra, ferro, diamante, etc.) para acelerar a colocação e replicação de blocos de forma prática.
+
+---
+
+## 📜 Histórico de Atualizações (Changelog)
+
+* **v2.3.0 (Atual):** Adição do mod Construction Wand para aceleração de construções.
+* **v2.2.0:** Adição do mod Simply Cats para gatos realistas e genética de pelagens.
+* **v2.1.0:** Adição de Create: New Age, More Create Burners e Create: Power Grid.
+* **v2.0.3:** Ajustes de balanceamento de receitas do Powah e Refined Storage.
+* **v2.0.1:** Correção de receitas de lixas do Create, adição de More Concrete e desativação de blocos de concreto redundantes.
+* **v2.0.0:** Grande atualização de rebalanceamento químico e metalúrgico via KubeJS.
+* **v1.0.0:** Lançamento inicial base do modpack.
 
 ---
 
