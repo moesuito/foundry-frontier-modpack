@@ -2,7 +2,7 @@
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-green.svg?style=flat-square&logo=minecraft)](https://minecraft.net)
 [![Forge](https://img.shields.io/badge/Forge-47.4.20-red.svg?style=flat-square)](https://files.minecraftforge.net)
-[![Versão](https://img.shields.io/badge/Version-v2.3.0-blue.svg?style=flat-square)](https://github.com/moesuito/foundry-frontier-modpack/releases)
+[![Versão](https://img.shields.io/badge/Version-v2.3.1-blue.svg?style=flat-square)](https://github.com/moesuito/foundry-frontier-modpack/releases)
 [![Plataforma](https://img.shields.io/badge/Launcher-Prism%20%2F%20PolyMC-orange.svg?style=flat-square)](#)
 
 Bem-vindo ao **Foundry & Frontier**, um modpack técnico focado em engenharia industrial avançada, automação encadeada e exploração espacial no Minecraft 1.20.1.
@@ -61,16 +61,20 @@ graph TD
 
 ---
 
-## ⚡ Novidades do Patch v2.3.0
+## ⚡ Novidades do Patch v2.3.1
 
-A versão `v2.3.0` adiciona facilidades para construções em larga escala:
-* **Construction Wand:** Adiciona varinhas de construção de diferentes materiais (pedra, ferro, diamante, etc.) para acelerar a colocação e replicação de blocos de forma prática.
+A versão `v2.3.1` foca em refinar a integração industrial e as receitas dos novos mods de energia:
+* **Unificação de Fios:** Reequilibrio de receitas na serra mecânica e stonecutter para gerar fios elétricos unificados.
+* **Ciclo de Conversão de Fios:** Permite converter livremente 1:1 fios elétricos duplicados no inventário.
+* **Gating de Cabos:** O cabo universal do Mekanism e cabos do Powah agora exigem fios regulados (insulated copper wire e copper wire de tags), mantendo a progressão linear.
+* **Limpeza do JEI:** Ocultados itens e bobinas redundantes e desativados os crafts com dependências ausentes (como o Ember Burner).
 
 ---
 
 ## 📜 Histórico de Atualizações (Changelog)
 
-* **v2.3.0 (Atual):** Adição do mod Construction Wand para aceleração de construções.
+* **v2.3.1 (Atual):** Unificação de receitas de fios industriais elétricos, ciclos shapeless e gating de cabos do Mekanism/Powah.
+* **v2.3.0:** Adição do mod Construction Wand para aceleração de construções.
 * **v2.2.0:** Adição do mod Simply Cats para gatos realistas e genética de pelagens.
 * **v2.1.0:** Adição de Create: New Age, More Create Burners e Create: Power Grid.
 * **v2.0.3:** Ajustes de balanceamento de receitas do Powah e Refined Storage.
