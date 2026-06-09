@@ -2,7 +2,7 @@
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-green.svg?style=flat-square&logo=minecraft)](https://minecraft.net)
 [![Forge](https://img.shields.io/badge/Forge-47.4.20-red.svg?style=flat-square)](https://files.minecraftforge.net)
-[![Versão](https://img.shields.io/badge/Version-v2.4.0-blue.svg?style=flat-square)](https://github.com/moesuito/foundry-frontier-modpack/releases)
+[![Versão](https://img.shields.io/badge/Version-v2.5.0-blue.svg?style=flat-square)](https://github.com/moesuito/foundry-frontier-modpack/releases)
 [![Plataforma](https://img.shields.io/badge/Launcher-Prism%20%2F%20PolyMC-orange.svg?style=flat-square)](#)
 
 Bem-vindo ao **Foundry & Frontier**, um modpack técnico focado em engenharia industrial avançada, automação encadeada e exploração espacial no Minecraft 1.20.1.
@@ -61,15 +61,27 @@ graph TD
 
 ---
 
-## ⚡ Novidades do Patch v2.4.0
+## ⚡ Novidades do Patch v2.5.0
 
-A versão `v2.4.0` introduz o mod **WorldEdit** (versão 7.2.15) tanto no cliente quanto no servidor dev. O WorldEdit é uma ferramenta essencial para edição rápida do mundo em ambientes criativos e administrativos, facilitando a construção de infraestrutura e projetos no modpack.
+A versão `v2.5.0` adiciona o conjunto **FTB Suite** para criação de clãs, proteção de territórios e utilitários de servidor, além do **Simple Voice Chat** para comunicação de voz por proximidade (VOIP) dentro do jogo. Inclui também a correção de um bug de sintaxe KubeJS na receita do Mekanism Universal Cable.
+
+### 🧑‍🤝‍🧑 FTB Suite — Clãs e Grupos
+- **FTB Teams** — Crie e gerencie times/clãs com `/ftbteams`
+- **FTB Chunks** — Reivindique e proteja chunks do mapa para o seu clã
+- **FTB Essentials** — Comandos `/home`, `/tpa`, `/warp`, `/back` e mais
+- **FTB Ranks** — Cargos com permissões configuráveis integrados ao LuckPerms
+- **FTB Library** — Dependência base da suite
+
+### 🔊 Simple Voice Chat — VOIP por Proximidade
+- Comunicação de voz in-game sem precisar de Discord externo
+- Funciona por proximidade (quanto mais perto, mais alto o volume)
 
 ---
 
 ## 📜 Histórico de Atualizações (Changelog)
 
-* **v2.4.0 (Atual):** Adição do mod WorldEdit (v7.2.15) no cliente e servidor dev para edição do mundo e construção criativa/administrativa.
+* **v2.5.0 (Atual):** Adição do conjunto FTB Suite (Teams, Chunks, Essentials, Ranks) para clãs e territórios, Simple Voice Chat para VOIP por proximidade, e correção de bug KubeJS na receita do Mekanism Universal Cable.
+* **v2.4.0:** Adição do mod WorldEdit (v7.2.15) no cliente e servidor dev para edição do mundo e construção criativa/administrativa.
 * **v2.3.1:** Unificação de receitas de fios industriais elétricos, ciclos shapeless e gating de cabos do Mekanism/Powah.
 * **v2.3.0:** Adição do mod Construction Wand para aceleração de construções.
 * **v2.2.0:** Adição do mod Simply Cats para gatos realistas e genética de pelagens.
