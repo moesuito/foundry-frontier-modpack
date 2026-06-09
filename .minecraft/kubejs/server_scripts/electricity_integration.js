@@ -139,7 +139,7 @@ ServerEvents.recipes(event => {
     'S#S'
   ], {
     S: '#forge:ingots/steel',
-    #: 'powergrid:insulated_copper_wire'
+    '#': 'powergrid:insulated_copper_wire'
   }).id('foundry_frontier:mekanism/basic_universal_cable_gated')
 
   // B. Powah - Removendo crafts alternativos que ignoram upgrades de tiers
